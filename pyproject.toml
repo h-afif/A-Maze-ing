@@ -1,0 +1,18 @@
+[project]
+name = "mazegen"
+version = "0.1.0"
+description = "a random maze generator packege that meets 1337 school a-maze-ing requirements."
+authors = [
+    {name = "afif afif@mail.com"}
+]
+requires-python = ">=3.10"
+packages = [
+    {include = "mazegen"}
+]
+dependencies = [
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
